@@ -1,3 +1,3 @@
 Welcome to the pipupdate wiki!
 
-*soon to be populated*
+You can find various pages, like command line arguments...and that's it for now. Shucks.
