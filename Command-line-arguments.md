@@ -1,22 +1,20 @@
-PIPupdate, starting with version 1.1, will now let you type in arguments into the command line, launching different parts of PIPupdate.
-
-None of these features are available, and are here (not) to tease you about the future of PIPupdate. If you always want to contribute, drop a PR!
+Eventually whenever I feel like not working on PyWeather and working on PIPupdate, I'll eventually add these arguments. To make PIPupdate more useful I guess?
 
 *psst...PR in GitHub lang means Pull Request, I was confused initially myself*
 
-# Requirements.txt install (PIPupdate 1.1 and later)
+# Requirements.txt install (PIPupdate 1.1.1 and later)
 
 Launched with the argument `-r` or `--requirements`. Selecting this option will let you perform an easy requirements.txt install.
 
 This part of PIPupdate will let you input the program name that you want to install (CaSe SeNsItIvE), along with the specific version you want to install. When you first select the argument, you will input how many programs you want to install. You can always install more programs if you said the amount of programs you wanted to install was lower than the amount you actually wanted to install.
 
-As of now, there is no way to exempt these programs from getting updated with PIPupdate, although I'll probably add that option later down the road (#1.4.1)
+As of now, there is no way to exempt these programs from getting updated with PIPupdate.
 
 # Force-reinstall everything (PIPupdate 1.2 and later)
 
 Launched with the argument `-fr` or `--forcereinstall`. Selecting this option will force reinstall all packages, including PIP.
 
-Simple. A chimp could figure out what this does. I have a pet chimp (psst...I don't. I have a dog, however!), and he actually typed all of this himself!
+This one is pretty self explanatory.
 
 # Uninstall everything (PIPupdate 1.3 and later)
 
@@ -42,4 +40,4 @@ In the initial 1.4.1 release, verbose logging will ONLY be added to the updater,
 
 # Force-update all programs (PIPupdate 2.0)
 
-Launched with the argument `-f` (it couldn't be -fu...you know why.) or `--forceupdate`. Since in 2.0, PIPupdate will finally get around to updating packages THAT ONLY NEED TO BE UPDATED, this option will of course, forcefully update all packages.
+No.
